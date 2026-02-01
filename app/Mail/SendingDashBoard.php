@@ -12,6 +12,7 @@ class SendingDashBoard extends Mailable
     use Queueable, SerializesModels;
 
     public $data; // Public property to hold email data
+    public $frontendURL; // Public property to hold frontend URL
 
     /**
      * Constructor to initialize email data.
@@ -19,6 +20,7 @@ class SendingDashBoard extends Mailable
     public function __construct($data)
     {
         $this->data = $data; // Assigning the passed data to the class property
+        $this->frontendURL = config('app.frontend_url');
     }
 
     /**
@@ -135,7 +137,7 @@ class SendingDashBoard extends Mailable
                         <table role='presentation' width='100%' cellspacing='0' cellpadding='0' border='0'>
                             <tr>
                                 <td align='center'>
-                                    <a href='http://192.168.100.184:8080/customer-dashboard/{$this->data['token']}' 
+                                    <a href='{$this->frontendURL}/customer-dashboard/{$this->data['token']}' 
                                         class='button' 
                                         style='display: inline-block; background: #007bff; color: #ffffff; 
                                                 padding: 10px 20px; text-decoration: none; font-size: 16px; 

@@ -18,10 +18,8 @@ use App\Http\Controllers\ManagerController;
 use App\Http\Controllers\ServingTimeController;
 use App\Http\Controllers\SurveyResponseController;
 use App\Http\Controllers\AppointmentController;
-use App\Http\Controllers\BranchController;
-use App\Http\Controllers\ResetWindowSettingController;
-use App\Http\Controllers\ArchiveController;
-use App\Models\Appointment;
+use App\Http\Controllers\BranchController; 
+use App\Http\Controllers\ArchiveController; 
 use App\Http\Controllers\StudentController;
 
 /*

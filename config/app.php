@@ -44,6 +44,10 @@ return [
 
     'debug' => (bool) env('APP_DEBUG', false),
 
+
+    // config/app.php
+    'frontend_url' => env('VITE_API_FRONTEND_URL'),
+
     /*
     |--------------------------------------------------------------------------
     | Application URL
